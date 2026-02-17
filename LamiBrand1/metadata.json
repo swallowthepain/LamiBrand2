@@ -1,0 +1,9 @@
+
+{
+  "name": "LAMI Brand - Portugal",
+  "description": "Experiência de retalho de moda de luxo com provador virtual IA Gemini e gestão de stock persistente.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
